@@ -123,7 +123,7 @@ def start(message):
 
 👨‍💻 سازنده: *امیرعلی فروزان اصل*
     """
-    bot.send_message(message.chat.id, text, parse_mode="Markdown")
+    bot.send_message(message.chat.id, text)
 
 @bot.message_handler(commands=['new_echo'])
 def new_echo_start(message):
@@ -255,7 +255,7 @@ def my_bots(message):
     for b in bots_list:
         text += f"• {b['name']} ({b['type']})\n"
     text += "\n👨‍💻 سازنده: *امیرعلی فروزان اصل*"
-    bot.send_message(message.chat.id, text, parse_mode="Markdown")
+    bot.send_message(message.chat.id, text)
 
 if __name__ == "__main__":
     print("🪄 ربات‌ساز شروع شد...")
